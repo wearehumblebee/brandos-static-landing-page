@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brandos — Brand Operating System</title>
+    <meta name="description" content="Brandos is the Brand Operating System." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="mark">◇</span>
+        <span class="wordmark">Brandos</span>
+      </header>
+
+      <section class="hero">
+        <h1>The Brand Operating System.</h1>
+        <p>One place for the rules, assets, and decisions that make your brand work.</p>
+        <a class="cta" href="mailto:hello@brandos.app">Request access</a>
+      </section>
+
+      <footer>
+        <span>© <span id="year"></span> Brandos</span>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
